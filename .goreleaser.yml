@@ -49,4 +49,4 @@ release:
   draft: true
 
 changelog:
-  skip: true
+  disable: true
